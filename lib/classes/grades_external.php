@@ -147,7 +147,7 @@ class core_grades_external extends external_api {
         $gradestructure = array();
         foreach ($grades as $grade) {
             $editinggrades = true;
-            $gradestructure[ $grade['studentid'] ] = array('userid' => $grade['studentid'], 'rawgrade' => $grade['grade']);
+            $gradestructure[ $grade['studentid'] ] = array('userid' => $grade['studentid'], 'rawgrade' => $grade['grade'], 'feedback' => $grade['str_feedback']);
         }
         if (!empty($params['itemdetails'])) {
             if (isset($params['itemdetails']['hidden'])) {
